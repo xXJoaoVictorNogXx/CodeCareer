@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎯 DevHunter - Plataforma de Vagas Remotas
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-14-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.0-38bdf8)
 
-First, run the development server:
+O **DevHunter** é uma aplicação web desenvolvida para conectar desenvolvedores a oportunidades de trabalho remoto em todo o mundo. O projeto consome a API pública da [Remotive.io](https://remotive.com/) para listar vagas reais em tempo real.
 
+## 🚀 Tecnologias Utilizadas
+
+O projeto foi construído utilizando as práticas mais modernas do ecossistema React/Next.js:
+
+- **Next.js (App Router):** Utilizado para roteamento e renderização do lado do servidor (SSR).
+- **React Server Components (RSC):** Para busca de dados eficiente diretamente no servidor.
+- **TypeScript:** Para tipagem estática e segurança do código.
+- **Tailwind CSS:** Para estilização responsiva e moderna.
+- **Fetch API:** Para consumo de dados (substituindo o Axios para reduzir o bundle size).
+
+## ✨ Funcionalidades
+
+- **Autenticação Simulada:** Sistema de login com validação de credenciais e persistência de token (Mock).
+- **Dashboard de Vagas:** Listagem de oportunidades com layout em Grid responsivo.
+- **Server-Side Rendering:** As vagas são carregadas no servidor para melhor performance e SEO.
+- **Detalhes da Vaga:** Página dinâmica (`/vaga/[id]`) que busca os detalhes de uma oportunidade específica.
+- **Feedback Visual:** Efeitos de hover e estados de carregamento.
+
+## 📦 Como Rodar o Projeto
+
+Siga os passos abaixo para rodar a aplicação em sua máquina local:
+
+### 1. Clone o repositório
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone [https://github.com/seu-usuario/devhunter.git](https://github.com/seu-usuario/devhunter.git)
+cd devhunter
